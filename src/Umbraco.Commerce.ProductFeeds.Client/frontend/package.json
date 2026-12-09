@@ -14,23 +14,23 @@
     "devDependencies": {
         "@eslint/js": "^9.39.0",
         "@hey-api/openapi-ts": "^0.99.0",
-        "autoprefixer": "^10.4.21",
+        "autoprefixer": "^10.7.1",
         "copyfiles": "^2.4.1",
-        "eslint": "^9.39.0",
+        "eslint": "^9.39.5",
         "globals": "^16.5.0",
-        "postcss": "^8.5.26",
-        "tailwindcss": "^4.1.16",
-        "ts-loader": "^9.5.4",
-        "typescript": "^5.9.3",
-        "typescript-eslint": "^8.46.2",
-        "vite": "^8.1.4",
-        "vite-tsconfig-paths": "^5.1.4"
+        "postcss": "^8.5.34",
+        "tailwindcss": "^4.3.5",
+        "ts-loader": "^9.6.2",
+        "typescript": "~6.0.3",
+        "typescript-eslint": "^8.75.0",
+        "vite": "^8.4.2",
+        "vite-tsconfig-paths": "^6.1.1"
     },
     "author": "",
     "license": "ISC",
     "dependencies": {
         "@umbraco-cms/backoffice": "19.0.0-rc1",
-        "@umbraco-commerce/backoffice": "19.0.0-rc.1",
+        "@umbraco-commerce/backoffice": "19.0.0-rc.2",
         "nanoid": "^5.1.16"
     }
 }
